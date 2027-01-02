@@ -1,7 +1,7 @@
 ## Hi, I’m Ricky Chen 👋
 
 Founder @Infinirc  
-Co-maintainer @vllm-project/vllm-metal  
+Core maintainer @vllm-project/vllm-metal  
 Maintainer @llmmanorg/llmman
 
 ### Projects & Links
